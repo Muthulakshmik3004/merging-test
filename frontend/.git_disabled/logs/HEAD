@@ -1,0 +1,4 @@
+0000000000000000000000000000000000000000 5c87c087477c8e7e89731cc90897a710f455ae40 Muthulakshmi3004 <muthulakshmik852@gmail.com> 1782368997 +0530	commit (initial): Initial commit
+5c87c087477c8e7e89731cc90897a710f455ae40 f3405b9b764a350d3911ab1c9ab010519eae6ef9 Muthulakshmi3004 <muthulakshmik852@gmail.com> 1782370724 +0530	commit: Add splash screen configuration to app.json
+f3405b9b764a350d3911ab1c9ab010519eae6ef9 681d52c427525b88ef2363f24a0867394bce082a Muthulakshmi3004 <muthulakshmik852@gmail.com> 1782373599 +0530	commit: Fix expo-linear-gradient to 13.0.2 (SDK 51 compatible, verified by expo-doctor)
+681d52c427525b88ef2363f24a0867394bce082a badc6f0ade9909d15d3750cba537626f5abca4ab Muthulakshmi3004 <muthulakshmik852@gmail.com> 1782378002 +0530	commit: Add expo-build-properties plugin with usesCleartextTraffic for Android HTTP support
